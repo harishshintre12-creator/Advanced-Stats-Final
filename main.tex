@@ -1,0 +1,111 @@
+\documentclass{beamer}
+
+\usetheme{Madrid}
+\usecolortheme{default}
+
+% -------------------------------
+% LOGO SETUP
+% -------------------------------
+\usepackage{graphicx}
+\logo{\includegraphics[height=0.8cm]{logo.png}}
+
+\title[Supply Chain Analytics]{Delivery Risk and Late-Delivery Analysis\\Using Supply Chain Data Analytics}
+\author{Hari}
+\institute{Montpellier Business School}
+\date{December 2025}
+
+\begin{document}
+
+%---------------------------------
+\begin{frame}
+\titlepage
+\end{frame}
+
+%---------------------------------
+\begin{frame}{1. Introduction}
+\begin{itemize}
+    \item Global supply chains face increasing uncertainty and operational complexity
+    \item Delivery delays negatively affect customer satisfaction and operational costs
+    \item Traditional planning approaches are often reactive
+    \item This project applies data analytics and machine learning to analyze and predict delivery risk
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{2. Data}
+\begin{itemize}
+    \item Real-world global supply chain dataset
+    \item More than 180,000 transaction records
+    \item Includes:
+    \begin{itemize}
+        \item Order and shipment timelines
+        \item Product categories
+        \item Customer geographical information
+        \item Delivery status and risk indicators
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{3. Preprocessing and Feature Engineering}
+\begin{itemize}
+    \item Removal of missing and inconsistent records
+    \item Selection of relevant operational and geographical variables
+    \item Feature engineering:
+    \begin{itemize}
+        \item Delivery delay = Actual shipping days -- Scheduled shipping days
+        \item Binary delivery risk variable based on delivery status
+    \end{itemize}
+    \item Encoding of categorical variables for machine learning
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{4. Methods}
+\begin{itemize}
+    \item Exploratory data analysis using descriptive statistics and visualizations
+    \item Statistical comparison of scheduled vs actual shipment days
+    \item Supervised machine learning model:
+    \begin{itemize}
+        \item Random Forest classifier
+        \item 70\% training / 30\% testing split
+    \end{itemize}
+    \item Interactive Streamlit dashboard for visualization
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{5. Results}
+\begin{itemize}
+    \item Significant gap observed between scheduled and actual shipment days
+    \item Delivery risk varies across regions and product categories
+    \item Machine learning model achieved satisfactory prediction accuracy
+    \item High-risk deliveries can be identified in advance
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{6. Discussion}
+\begin{itemize}
+    \item Delivery delays are systematic rather than random
+    \item Regional and product-level differences highlight operational bottlenecks
+    \item Predictive analytics enables proactive risk mitigation
+    \item Results demonstrate practical value for logistics decision-making
+\end{itemize}
+\end{frame}
+
+%---------------------------------
+\begin{frame}{7. Conclusion}
+\begin{itemize}
+    \item Data analytics and machine learning improve supply chain visibility
+    \item Delivery risk can be predicted using operational data
+    \item Supports proactive supply chain risk management
+    \item Future work:
+    \begin{itemize}
+        \item Integration of real-time and external data
+        \item Use of advanced machine learning models
+    \end{itemize}
+\end{itemize}
+\end{frame}
+
+\end{document}
